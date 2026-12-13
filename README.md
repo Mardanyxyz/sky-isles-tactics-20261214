@@ -3,7 +3,9 @@
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 ![Static](https://img.shields.io/badge/static-no_build_step-blue)
 ![Canvas](https://img.shields.io/badge/canvas-1280x480-orange)
-[![make.fun bounty](https://img.shields.io/badge/make.fun-turn--based_tactics-8b3fe8)](https://make.fun/competitions/best-turn-based-tactics-game-20261213-1600)
+[![make.fun · best-turn-based-tactics-game-20261213-1600](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/Mardanyxyz/sky-isles-tactics-20261214/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/Mardanyxyz/sky-isles-tactics-20261214/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
 
 A bright isometric turn-based tactics game on floating sky isles, built for
 the make.fun bounty [Make the best turn-based tactics game](https://make.fun/competitions/best-turn-based-tactics-game-20261213-1600).
